@@ -16,3 +16,12 @@ When this plugin is installed there will be a new "Runner" i.e, when you edit yo
 
 If you place the following in a properties file and configure the path in the build step
 
+    foo={system.build.number}bar
+    system.bug=xyz
+    env.abc={env.JDK_17}XXXX123
+
+In the above cases
+
+* A configuration parameter called **foo** will be set with a value of **13bar** where "13" is the build.number system property
+* A system parameter called **bug** will be set to a value of "xyz"
+* An environment variable called **abc** will be set to **C:\Java\bin\javaXXX123** with the JDK_!7 env var expanded
