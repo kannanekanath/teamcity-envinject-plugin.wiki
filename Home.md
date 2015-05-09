@@ -25,3 +25,8 @@ In the above cases
 * A configuration parameter called **foo** will be set with a value of **13bar** where "13" is the build.number system property
 * A system parameter called **bug** will be set to a value of "xyz"
 * An environment variable called **abc** will be set to **C:\Java\bin\javaXXX123** with the JDK_!7 env var expanded
+
+## Development Guid
+
+1. The project was built using Java 1.7, Maven 3.0.3 for Teamcity 9.0.4 (build 32407). In general it should work for any JDK 1.7, Maven 3.x.
+2. To build this project you can simply sync the code and run "mvn install package" which will produce the plugin zip.
