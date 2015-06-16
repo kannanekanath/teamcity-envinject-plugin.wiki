@@ -2,7 +2,7 @@
 
 ## Purpose
 
-An EnvInject plugin for Teamcity. The inspiration is from https://wiki.jenkins-ci.org/display/JENKINS/EnvInject+Plugin. Basically there will be teams/companies that have their environment variables in some properties files which should be initialised on Builds. This plugin provides a runner for this purpose
+An EnvInject plugin for Teamcity. The inspiration is from https://wiki.jenkins-ci.org/display/JENKINS/EnvInject+Plugin. For teams/companies that have their environment variables in some properties files which should be initialized on Builds. This plugin provides a runner for this purpose
 
 ## Download/Usage
 
