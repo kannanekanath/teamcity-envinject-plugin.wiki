@@ -13,6 +13,7 @@ The latest version is 1.0 which is available from https://github.com/calmstorm/t
 * Properties are specified as key value pairs
 * Ability to configure system/environment/configuration parameters in Teamcity
 * Ability to compose property values from existing system/environment/configuration parameters.
+* From Version 1.1 empty lines or lines beginning with "#" (for comments) will be ignored. 
 
 When this plugin is installed there will be a new "Runner" i.e, when you edit your build type/job you will see a runner named "Inject Environment Variables". You can use this to provide properties from a file or directly inlined into the text area.
 
